@@ -1,0 +1,41 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Local data / exports
+*.csv
+*.xlsx
+*.xls
+Olive Petty cash Report FY 26-27/
+
+# Learned mappings (per-machine)
+petty_cash_ai/memory.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Debug / scratch
+debug*.log
+*_test_out*.xlsx
+
+# Streamlit Cloud: use app secrets for keys, not this file
+.streamlit/secrets.toml
+
+# stray copy at repo root (use assets/olivelogo.png)
+/olivelogo.png
